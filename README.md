@@ -18,3 +18,28 @@ Bem-vindo ao repositório da atividade prática de **CI/CD**! Este projeto foi d
 ## 🔄 Como funciona o nosso Pipeline?
 
 Sempre que você altera o arquivo `index.html` ou adiciona uma nova funcionalidade, o fluxo abaixo é disparado automaticamente:
+
+[ Desenvolvedor ]
+│
+▼ (git push origin main)
+[ GitHub Repository ]
+│
+▼ (Gatilho automático)
+[ 🤖 GitHub Actions Workflow ]
+├── 🏗️ Job 1: Build (CI) ──> Baixa o código e empacota os arquivos estáticos
+└── 🚀 Job 2: Deploy (CD) ─> Publica o pacote no GitHub Pages
+│
+
+---
+
+## 📁 Estrutura do Repositório
+
+```text
+.
+├── .github/
+│   └── workflows/
+│       └── deploy.yml      # Configuração da esteira (Pipeline CI/CD)
+├── index.html              # Página principal (HTML + CSS)
+└── README.md               # Documentação do projeto
+▼
+[ 🌐 Site Atualizado no Ar! ]
